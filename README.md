@@ -54,10 +54,12 @@ gcc -O2 -fopenmp -ffp-contract=off -o check check.c v.c cm_expf_ref.c -lm
 
 # Clean file against current CORE-MATH (all 2^32 inputs, 4 modes)
 gcc -O2 -fopenmp -Dcr_expf=new_expf -c ../expf.c -o n.o
-gcc -O2 -fopenmp -c cm_expf_ref.c -o r.o && gcc -O2 -fopenmp verif.c n.o r.o -o verif_x -lm && ./verif_x
+gcc -O2 -fopenmp -c cm_expf_ref.c -o r.o
+gcc -O2 -fopenmp verif.c n.o r.o -o verif_x -lm && ./verif_x
 
 # logf: the cheap midpoint check is switched on with VGRID=1
-cd ../logf && gcc -O2 -fopenmp -ffp-contract=off -o check check.c v.c cm_logf_ref.c -lm
+cd ../logf
+gcc -O2 -fopenmp -ffp-contract=off -o check check.c v.c cm_logf_ref.c -lm
 VGRID=1 ./check p_base.txt --full
 
 # Official CORE-MATH benchmark, old vs new (Linux, about 30-40 minutes)
@@ -78,14 +80,12 @@ A home-made harness on a shared cloud machine first suggested 17 to 26 % faster 
 
 ## Layout
 
-```
-cpu/          drop-in CORE-MATH files: exp2f.c expf.c exp10f.c logf.c
-cpu/<fn>/     hard cases, search, exhaustive checkers, reference copy of CORE-MATH
-cpu/bench/    official perf.sh comparison script and Ryzen results
-gpu/          float-only exact exp2f (fexp2.h, tabf.h), double fallback (cr2.h), benchmarks
-koza/         programs found by the GPU genetic-programming search, timing, re-verification, RTX 5090 logs
-SHA256SUMS    fingerprints of every file
-```
+- `cpu/`: drop-in CORE-MATH files (exp2f.c, expf.c, exp10f.c, logf.c)
+- `cpu/<fn>/`: hard cases, search, exhaustive checkers, reference copy of CORE-MATH
+- `cpu/bench/`: official perf.sh comparison script and Ryzen results
+- `gpu/`: float-only exact exp2f (fexp2.h, tabf.h), double fallback (cr2.h), benchmarks
+- `koza/`: programs found by the GPU genetic-programming search, timing, re-verification, RTX 5090 logs
+- `SHA256SUMS`: fingerprints of every file
 
 ## See also
 

@@ -3,7 +3,7 @@ bf5d876c1d0016da937e9a82eb92eb45f7d82bb9bbdd364fb5ef98a3894fd72b  ./.zenodo.json
 7738f37d41d3545eb868722f6e062a5e61115e7b54b88fbbcd6ed3e7aebadd50  ./CITATION.cff
 8702f7b67f57a4aa0731d9190709f3d598d58b594726d3881e8778fa4bd4d76b  ./LICENSE
 156d7fdc8c9aa631e1afdcce606f608f49baec066edeff5eb76a0866ef636425  ./README.fr.md
-5f9cae8f695d23af6daf1f8ee059bb148442660a587efac65194216e933dee00  ./README.md
+b37ee3c0a2787efd0c941503900cfba9b8f76635c2e8eb517fd894c80940cb8f  ./README.md
 43b03b382d915b4ab414872edbd97d4ce1c4208857ade2af1cfb0a595a1de337  ./cpu/bench/bench_homemade_expf.c
 6ca194ee3ff6ce5d23022fff221ccb7594b725549f961ef087f8d7b5320ad20c  ./cpu/bench/results_ryzen7800x3d_official.txt
 53c206f80c0c9c60f1990165baa9453d1c0c1e72dc9e8cb0f9564457b6b16fde  ./cpu/bench/run_officiel.sh
