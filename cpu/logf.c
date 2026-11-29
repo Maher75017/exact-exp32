@@ -1,7 +1,7 @@
 /* Correctly-rounded logarithm function for binary32 value.
 
 Copyright (c) 2023 Alexei Sibidanov.
-Copyright (c) 2026 Maher El Hmissi (fast path without rounding test).
+Copyright (c) 2026 Maher EL HMISSI (fast path without rounding test).
 
 This file is part of the CORE-MATH project
 (https://core-math.gitlabpages.inria.fr/).

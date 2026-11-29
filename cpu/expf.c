@@ -1,7 +1,7 @@
 /* Correctly-rounded natural exponential function for binary32 value.
 
 Copyright (c) 2023 Alexei Sibidanov.
-Copyright (c) 2026 Maher El Hmissi (rounding-test-free fast path).
+Copyright (c) 2026 Maher EL HMISSI (rounding-test-free fast path).
 
 This file is part of the CORE-MATH project
 (https://core-math.gitlabpages.inria.fr/).

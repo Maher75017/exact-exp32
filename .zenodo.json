@@ -4,7 +4,7 @@
   "description": "Correctly rounded exp2f, expf, exp10f and logf without a rounding test on the CPU, a float-only correctly rounded exp2f on an NVIDIA GPU (RTX 5090), and a Koza-style genetic-programming search on the GPU for faster exact code. Every candidate is checked on all 2^32 inputs.",
   "creators": [
     {
-      "name": "El Hmissi, Maher"
+      "name": "EL HMISSI, Maher"
     }
   ],
   "license": "MIT",

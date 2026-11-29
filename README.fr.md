@@ -4,7 +4,7 @@
 
 Exponentielles en simple précision exactes (`exp2f`, `expf`, `exp10f`) sans test d'arrondi sur processeur, un `exp2f` exact calculé uniquement en float sur carte graphique NVIDIA, et une recherche par programmation génétique (à la Koza) de code exact plus rapide. Chaque candidat est vérifié sur les 2^32 entrées.
 
-Auteur : Maher El Hmissi, novembre 2026. English: [README.md](README.md).
+Auteur : Maher EL HMISSI, novembre 2026. English: [README.md](README.md).
 
 ## Résultats
 

@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 title: "exact-exp32: correctly rounded single-precision exponentials, float-only exp2f on GPU, and a GPU genetic-programming search"
 authors:
-  - family-names: "El Hmissi"
+  - family-names: "EL HMISSI"
     given-names: "Maher"
 version: "1.0.0"
 doi: "10.5281/zenodo.24485607"

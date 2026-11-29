@@ -4,7 +4,7 @@ L = open(sys.argv[1]).read().split(); s = int(L[2]); d = 5
 C = L[3:3+d]; T = L[3+d:3+d+64]
 src = open("cm_exp10f_ref.c").read()
 head = src[:src.index("#include <stdlib.h>")]
-head = head.replace("Copyright (c) 2023 Alexei Sibidanov.", "Copyright (c) 2023 Alexei Sibidanov.\nCopyright (c) 2026 Maher El Hmissi (rounding-test-free fast path).")
+head = head.replace("Copyright (c) 2023 Alexei Sibidanov.", "Copyright (c) 2023 Alexei Sibidanov.\nCopyright (c) 2026 Maher EL HMISSI (rounding-test-free fast path).")
 inc = """#include <stdint.h>
 #include <errno.h>
 

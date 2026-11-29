@@ -5,7 +5,7 @@ L = open(sys.argv[1]).read().split(); s = int(L[2])
 C = L[3:3+d]; T = L[3+d:3+d+64]
 src = open("cm_expf_ref.c").read()
 head = src[:src.index("float cr_expf(float x){")]
-head = head.replace("Copyright (c) 2023 Alexei Sibidanov.", "Copyright (c) 2023 Alexei Sibidanov.\nCopyright (c) 2026 Maher El Hmissi (rounding-test-free fast path).")
+head = head.replace("Copyright (c) 2023 Alexei Sibidanov.", "Copyright (c) 2023 Alexei Sibidanov.\nCopyright (c) 2026 Maher EL HMISSI (rounding-test-free fast path).")
 def fmt(v): return float.fromhex(v).hex() if False else "0x%sp%s" % (v.split("0x")[1].split("p")[0].ljust(15,"0"), v.split("p")[1] if v.split("p")[1].startswith("-") else "+"+v.split("p")[1].lstrip("+"))
 tb = ",\n     ".join(", ".join(fmt(T[i+j]) for j in range(4)) for i in range(0,64,4))
 cc = ", ".join(fmt(c) for c in C)
